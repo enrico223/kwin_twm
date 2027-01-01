@@ -1,0 +1,11 @@
+{
+    "name": "kwin_twm",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Master/stack tiling for Plasma 6 with floating context-window rules",
+    "scripts": {
+        "check": "node --check contents/code/main.js && node --test tests/*.test.js",
+        "test": "node --test tests/*.test.js"
+    },
+    "license": "GPL-3.0-only"
+}
