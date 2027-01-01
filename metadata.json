@@ -1,22 +1,22 @@
-{ "KPlugin": {
-	"Name": "Tiling window manager",
-	"Description": "My personal tiling window manager",
-	"Icon": "preferences-system-windows",
-	"Authors": [
-		{
-			"Email": "enrico.salamon@gmail.com",
-			"Name": "Enrico Salamon"
-		}
-	],
-"Id": "myscript",
-       "Version": "1.0",
-       "License": "GPLv3",
-       "Website": "https://github.com/username/myscript"
-  },
-   "X-Plasma-API": "javascript",
-   "X-Plasma-MainScript": "code/main.js",
-   "KPackageStructure": "KWin/Script"
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Name": "Master Tiling",
+        "Description": "Master/stack tiling for Plasma 6 with floating context-window rules",
+        "Icon": "preferences-system-windows",
+        "Authors": [
+            {
+                "Email": "enrico.salamon@gmail.com",
+                "Name": "Enrico Salamon"
+            }
+        ],
+        "Id": "kwin_twm",
+        "Version": "1.0",
+        "License": "GPLv3",
+        "Website": "https://github.com/enrico223/kwin_twm",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-API-Minimum-Version": "6.8",
+    "X-Plasma-MainScript": "code/main.js"
 }
-
-
-
