@@ -1,5 +1,5 @@
 var MASTER_FACTOR = 0.55;
-var GAP_SIZE = 8;
+var GAP_SIZE = 4;
 var WINDOW_RULES = [];
 
 var FLOATING_PROPERTIES = [
